@@ -1,0 +1,64 @@
+{
+    "arquivo": "dataset_02_parceiroB.csv",
+    "grupo_recomendado": "Grupo 1",
+    "decisao": "Escalar",
+    "justificativa": "Grupo 1 apresentou o maior lucro e diferença estatisticamente significativa em relação aos demais grupos.",
+    "metricas": [
+        {
+            "Grupos de usuários": "Grupo 1",
+            "compradores": 7990,
+            "comissão": 450321.0,
+            "cashback": 163751.0,
+            "vendas_totais": 4093818.0,
+            "lucro": 286570.0,
+            "margem": 0.07000066930185954,
+            "ticket_medio": 512.3677096370463,
+            "cashback_medio": 20.494493116395493
+        },
+        {
+            "Grupos de usuários": "Grupo 2",
+            "compradores": 5452,
+            "comissão": 314935.0,
+            "cashback": 171778.0,
+            "vendas_totais": 2863019.0,
+            "lucro": 143157.0,
+            "margem": 0.05000211315398186,
+            "ticket_medio": 525.1318782098313,
+            "cashback_medio": 31.50733675715334
+        },
+        {
+            "Grupos de usuários": "Grupo 3",
+            "compradores": 5029,
+            "comissão": 289290.0,
+            "cashback": 236697.0,
+            "vendas_totais": 2629963.0,
+            "lucro": 52593.0,
+            "margem": 0.01999761973837655,
+            "ticket_medio": 522.9594352754027,
+            "cashback_medio": 47.066414794193676
+        }
+    ],
+    "comparacoes_estatisticas": [
+        {
+            "grupo_a": "Grupo 1",
+            "grupo_b": "Grupo 2",
+            "estatistica_t": 8.38691381587812,
+            "p_valor": 4.629281478826376e-13,
+            "significativo": true
+        },
+        {
+            "grupo_a": "Grupo 1",
+            "grupo_b": "Grupo 3",
+            "estatistica_t": 15.433578293311509,
+            "p_valor": 2.4674986580500853e-23,
+            "significativo": true
+        },
+        {
+            "grupo_a": "Grupo 2",
+            "grupo_b": "Grupo 3",
+            "estatistica_t": 10.177201938475998,
+            "p_valor": 1.0496105900278456e-15,
+            "significativo": true
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "arquivo": "dataset_01_parceiroA.csv",
+    "grupo_recomendado": "Grupo 1",
+    "decisao": "Resultado inconclusivo",
+    "justificativa": "Grupo 1 apresentou o maior lucro, mas a diferença em relação a pelo menos um grupo não foi estatisticamente significativa.",
+    "metricas": [
+        {
+            "Grupos de usuários": "Grupo 1",
+            "compradores": 9633,
+            "comissão": 638135.0,
+            "cashback": 233424.0,
+            "vendas_totais": 5605173.0,
+            "lucro": 404711.0,
+            "margem": 0.07220312379296767,
+            "ticket_medio": 581.8720024914356,
+            "cashback_medio": 24.231703519152912
+        },
+        {
+            "Grupos de usuários": "Grupo 2",
+            "compradores": 10814,
+            "comissão": 728178.0,
+            "cashback": 370659.0,
+            "vendas_totais": 6423096.0,
+            "lucro": 357519.0,
+            "margem": 0.05566147540064791,
+            "ticket_medio": 593.96116145737,
+            "cashback_medio": 34.27584612539301
+        },
+        {
+            "Grupos de usuários": "Grupo 3",
+            "compradores": 11410,
+            "comissão": 767887.0,
+            "cashback": 503600.0,
+            "vendas_totais": 6785856.0,
+            "lucro": 264287.0,
+            "margem": 0.03894674452272492,
+            "ticket_medio": 594.7288343558282,
+            "cashback_medio": 44.13672217353199
+        }
+    ],
+    "comparacoes_estatisticas": [
+        {
+            "grupo_a": "Grupo 1",
+            "grupo_b": "Grupo 2",
+            "estatistica_t": 1.5155020313304652,
+            "p_valor": 0.13145227429418885,
+            "significativo": false
+        },
+        {
+            "grupo_a": "Grupo 1",
+            "grupo_b": "Grupo 3",
+            "estatistica_t": 5.131129488690517,
+            "p_valor": 9.528422346349859e-07,
+            "significativo": true
+        },
+        {
+            "grupo_a": "Grupo 2",
+            "grupo_b": "Grupo 3",
+            "estatistica_t": 3.971257257876172,
+            "p_valor": 0.00010865662512769827,
+            "significativo": true
+        }
+    ]
+}

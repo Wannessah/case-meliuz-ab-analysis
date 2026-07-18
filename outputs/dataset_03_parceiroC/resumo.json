@@ -1,0 +1,39 @@
+{
+    "arquivo": "dataset_03_parceiroC.csv",
+    "grupo_recomendado": "Grupo 1",
+    "decisao": "Escalar",
+    "justificativa": "Grupo 1 apresentou o maior lucro e diferença estatisticamente significativa em relação aos demais grupos.",
+    "metricas": [
+        {
+            "Grupos de usuários": "Grupo 1",
+            "compradores": 4549,
+            "comissão": 121693.0,
+            "cashback": 86924.0,
+            "vendas_totais": 1738460.0,
+            "lucro": 34769.0,
+            "margem": 0.0199998849556504,
+            "ticket_medio": 382.16311277203783,
+            "cashback_medio": 19.108375467135634
+        },
+        {
+            "Grupos de usuários": "Grupo 2",
+            "compradores": 4522,
+            "comissão": 117967.0,
+            "cashback": 117967.0,
+            "vendas_totais": 1685235.0,
+            "lucro": 0.0,
+            "margem": 0.0,
+            "ticket_medio": 372.6747014595312,
+            "cashback_medio": 26.08735072976559
+        }
+    ],
+    "comparacoes_estatisticas": [
+        {
+            "grupo_a": "Grupo 1",
+            "grupo_b": "Grupo 2",
+            "estatistica_t": 25.95614907159081,
+            "p_valor": 2.604924382478818e-28,
+            "significativo": true
+        }
+    ]
+}

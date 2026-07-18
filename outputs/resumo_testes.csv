@@ -1,0 +1,4 @@
+nome_teste,descricao,resultado,decisao
+Parceiro A,Teste A/B de cashback entre diferentes grupos de usuários.,"Grupo 1 apresentou o maior lucro, mas a diferença em relação a pelo menos um grupo não foi estatisticamente significativa.",Resultado inconclusivo
+Parceiro B,Teste A/B de cashback entre diferentes grupos de usuários.,Grupo 1 apresentou o maior lucro e diferença estatisticamente significativa em relação aos demais grupos.,Escalar
+Parceiro C,Teste A/B de cashback entre diferentes grupos de usuários.,Grupo 1 apresentou o maior lucro e diferença estatisticamente significativa em relação aos demais grupos.,Escalar
